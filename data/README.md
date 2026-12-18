@@ -1,8 +1,10 @@
 # Palmer Penguins Dataset
 
 ## Data Source
-I obtained the penguins.csv dataset from the CIS215
-course data pack provided by my instructor.
+The original data was collected by Dr. Kristen Gorman and the
+Palmer Station Long Term Ecological Research (LTER) program.
+
+Original source: https://allisonhorst.github.io/palmerpenguins/
 
 Date accessed: December 6, 2026
 
