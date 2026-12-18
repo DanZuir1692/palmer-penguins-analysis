@@ -9,9 +9,10 @@ creating charts, and a review of possible biases and limitations in the data.
 ## AI Assistance Disclosure
 
 I used ChatGPT (GPT-6.2, Instant) to help me set up
-Git and GitHub as I was not in class when we set that up, 
-and for guidance with troubleshooting errors 
-and organizing my project documentation.
+Git and GitHub as I was not in class when we set that up. I 
+also used it for guidance with troubleshooting errors, help with
+saving my visualizations, and for some of my python code which I 
+commented on which parts it helped. It also helped organize my project documentation.
 I followed the guidance provided by Mr. Vega and manually entered 
 the code and Git commands throughout the project.
 
